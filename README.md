@@ -37,4 +37,4 @@ title bar) and what you were doing.
 
 ---
 
-*Internal tooling for Windows endpoint support teams.*
+*Internal tooling for Device support teams.*
